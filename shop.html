@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop</title>
+  <link rel="stylesheet" href="assets/styles/style.css">
+  <script src="assets/js/carousel.js"></script>
+</head>
+<body>
+     <!-- NAV BAR -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="./index.html">skeen</a>
+        </div>
+        <nav>
+         <ul>
+          <li><a href="index.html">HOME</a></li>
+        <li><a href="shop.html">SHOP</a></li>
+        <li><a href="contact.html">CONTACT</a></li>  
+           </ul>
+        </nav>
+        <a href="#" class="cart-btn">ADD TO CART</a>
+    </header>
+
+
+
+
+
+  <div class="filter-bar">
+
+  <select id="skinFilter">
+    <option value="all">All Skin Types</option>
+    <option value="oily">Oily Skin</option>
+    <option value="dry">Dry Skin</option>
+    <option value="sensitive">Sensitive Skin</option>
+  </select>
+
+  <select id="priceFilter">
+    <option value="all">All Prices</option>
+    <option value="low">Under $100</option>
+    <option value="mid">$100 - $150</option>
+    <option value="high">Above $150</option>
+  </select>
+
+</div>
+
+
+
+
+
+
+    <section class="shop-section">
+  <h2 class="meet-skin-subtitle">
+    WE'RE HERE TO MAKE DAILY ROUTINES BETTER FOR YOUR BODY AND BETTER 
+    FOR OUR PLANET - BECAUSE SMALL CHANGE CAN MAKE A BIG IMPACT.
+  </h2>
+
+    <section>
+
+<section class="shop-controls">
+  <div class="shop-controls-wrapper">
+
+    <div class="results-count">
+      <p>SHOWING ALL PRODUCTS</p>
+    </div>
+
+    <div class="filter-bar">
+
+      <details class="filter-item">
+        
+
+        <summary class="filter-toggle">Skin Concern ▾</summary>
+        <div class="filter-dropdown">
+          <label><input type="checkbox" value="acne"> Acne & Blemishes</label>
+          <label><input type="checkbox" value="dryness"> Dryness</label>
+          <label><input type="checkbox" value="aging"> Fine Lines & Aging</label>
+          <label><input type="checkbox" value="pigmentation"> Dark Spots</label>
+        </div> 
+      </details>
+
+      <details class="filter-item">
+        <summary class="filter-toggle">Product Type ▾</summary>
+        <div class="filter-dropdown">
+          <label><input type="checkbox" value="cleanser"> Cleansers</label>
+          <label><input type="checkbox" value="serum"> Serums</label>
+          <label><input type="checkbox" value="oil"> Face Oils</label>
+          <label><input type="checkbox" value="cream"> Moisturizers</label>
+          <label><input type="checkbox" value="body"> Body Care</label>
+        </div>
+      </details>
+
+      <details class="filter-item">
+        <summary class="filter-toggle">Price Range ▾</summary>
+        <div class="filter-dropdown">
+          <label><input type="radio" name="price" value="all" checked> All Prices</label>
+          <label><input type="radio" name="price" value="low"> Under $60</label>
+          <label><input type="radio" name="price" value="mid"> $60 - $80</label>
+          <label><input type="radio" name="price" value="high"> Over $80</label>
+        </div>
+      </details>
+
+      <button class="reset-filters" onclick="location.reload()">Clear All</button>
+
+    </div>
+  </div>
+</section>
+</section>
+    </section>
+
+
+
+
+<div class="shop-container">
+  <div class="shop-product-main">
+    <div class="shop-gallery-shop">
+      <a href="https://wa.me/27721234567?text=Hi! I want to order Body Power" 
+         target="_blank" 
+          style="text-decoration: none; color: inherit;">
+      <img src="./assets/images/product1.png" alt="Great Face Oil" class="shop-main-image-shop" id="shopMainImage">
+      </a>
+      <div class="shop-thumbnails-shop">
+        <img src="./assets/images/product5.png" alt="Thumb 1" class="shop-thumb-shop active" onclick="changeShopImage(this)">
+        <img src="./assets/images/product4.png" alt="Thumb 2" class="shop-thumb-shop" onclick="changeShopImage(this)">
+        <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=200" alt="Thumb 3" class="shop-thumb-shop" onclick="changeShopImage(this)">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=200" alt="Thumb 4" class="shop-thumb-shop" onclick="changeShopImage(this)">
+        <img src="./assets/images/product7.png" alt="Thumb 5" class="shop-thumb-shop" onclick="changeShopImage(this)">
+      </div>
+    </div>
+
+    <div class="shop-product-info-shop">
+      <h1 class="shop-product-title-shop">Great Face Oil</h1>
+      <div class="shop-rating-shop">★★★★★</div>
+      <p class="shop-description-shop">
+        Nourishing face oil crafted with natural botanicals. Deeply hydrates and restores your skin's natural glow. Perfect for daily routines that care for you and the planet.
+      </p>
+      <div class="shop-price-shop">$88.00</div>
+      <button class="shop-add-cart-shop">ADD TO CART</button>
+
+      <div class="shop-offer-box-shop">
+        <h3 class="shop-offer-title-shop">🔥 Special Offer: Buy 3, Save More</h3>
+        <table class="shop-offer-table-shop">
+          <tr>
+            <th>Product</th>
+            <th>Normal Price</th>
+            <th>Offer Price</th>
+          </tr>
+          <tr>
+            <td>Face Cream</td>
+            <td><span class="shop-price-old-shop">$78.00</span></td>
+            <td><strong>$60.00</strong></td>
+          </tr>
+          <tr>
+            <td>Hair Gel</td>
+            <td><span class="shop-price-old-shop">$78.00</span></td>
+            <td><strong>$60.00</strong></td>
+          </tr>
+          <tr>
+            <td>Great Face Oil</td>
+            <td><span class="shop-price-old-shop">$88.00</span></td>
+            <td><strong>$70.00</strong></td>
+          </tr>
+          <tr>
+            <td>Body Power</td>
+            <td><span class="shop-price-old-shop">$50.00</span></td>
+            <td><strong>$40.00</strong></td>
+          </tr>
+        </table>
+        <p class="shop-offer-note-shop">*Add any 3 products to cart to activate discount</p>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  
+  <section class="product-tabs">
+  <!-- Tab Buttons -->
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="openTab(event, 'description')">Description</button>
+    <button class="tab-btn" onclick="openTab(event, 'specs')">Specifications</button>
+    <button class="tab-btn" onclick="openTab(event, 'reviews')">Reviews ★ 4.9</button>
+  </div>
+
+  <!-- Tab Content -->
+  <div class="tab-content">
+    
+    <!-- 1. DESCRIPTION TAB -->
+    <div id="description" class="tab-panel active">
+      <h3>About Our Skincare Range</h3>
+      <p>
+        We’re a Cape Town beauty shop creating natural skincare for South African skin. Our facial oils, serums, 
+        and creams are made in small batches using marula oil, baobab, rooibos extract, and tea tree — ingredients 
+        that actually work for dryness, acne, and dark marks in our climate.
+      </p>
+      <p>
+        No parabens, no sulfates, no animal testing. Just clean, honest products. We also give free skincare advice 
+        on WhatsApp before you buy, so you get the right product for your skin type. 
+      </p>
+      <ul class="feature-list">
+        <li>✓ Handmade in Cape Town — fresh batches every week</li>
+        <li>✓ For all skin types: oily, dry, sensitive, combination</li>
+        <li>✓ Free WhatsApp consultation to match you with the right product</li>
+        <li>✓ Courier delivery across South Africa — 2 to 4 days</li>
+        <li>✓ Same-day collection available in Cape Town</li>
+        <li>✓ Bulk pricing for salons, spas, and resellers</li>
+      </ul>
+    </div>
+
+    <!-- 2. SPECIFICATIONS TAB -->
+    <div id="specs" class="tab-panel">
+      <h3>Product Specifications</h3>
+      <table class="specs-table">
+        <tr><td>Product Range</td><td>Facial Oils, Vitamin C Serum, Clay Masks, Cleansers, Moisturisers</td></tr>
+        <tr><td>Key Ingredients</td><td>Marula Oil, Baobab Oil, Rooibos Extract, Tea Tree, Vitamin E</td></tr>
+        <tr><td>Skin Concerns</td><td>Dry skin, Acne, Dark marks, Uneven tone, Anti-aging</td></tr>
+        <tr><td>Bottle Sizes</td><td>30ml | 50ml | 100ml Glass bottles with dropper</td></tr>
+        <tr><td>Formulation</td><td>100% Natural, Cruelty-Free, No Parabens or Sulfates</td></tr>
+        <tr><td>Shelf Life</td><td>12 months unopened, 6 months after opening</td></tr>
+        <tr><td>Made In</td><td>Cape Town, South Africa</td></tr>
+        <tr><td>Packaging</td><td>Recyclable glass, UV-protective amber bottles</td></tr>
+        <tr><td>Shipping</td><td>Courier nationwide via The Courier Guy / Pudo</td></tr>
+        <tr><td>Suitable For</td><td>All genders, Ages 13+, Pregnancy-safe formulas available</td></tr>
+      </table>
+    </div>
+
+    <!-- 3. REVIEWS TAB -->
+    <div id="reviews" class="tab-panel">
+      <div class="reviews-header">
+        <h3>What Clients Say About Us</h3>
+        <div class="rating-summary">
+          <span class="avg-rating">4.9</span>
+          <div class="stars">★★★★★</div>
+          <span class="total-reviews">Based on 186 verified reviews</span>
+        </div>
+      </div>
+
+      <!-- Review 1 -->
+      <div class="review-card">
+        <div class="review-top">
+          <strong>Zanele K. – Khayelitsha</strong>
+          <span class="verified">Verified Buyer</span>
+          <span class="review-date">14 June 2026</span>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>
+          My skin was so dry and flaky every winter. The marula facial oil from this shop changed my skin in 2 weeks. 
+          The owner even WhatsApped me to check if I’m using it right. Delivery to Khayelitsha was 2 days only. 
+          I feel like they actually care about customers, not just money.
+        </p>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card">
+        <div class="review-top">
+          <strong>Chloe V. – Salon Owner, Durbanville</strong>
+          <span class="verified">Salon Partner</span>
+          <span class="review-date">9 June 2026</span>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>
+          I use their Vitamin C serum for client facials and the glow is instant. My clients always ask to buy it after. 
+          Their courier service is reliable — stock arrives at my salon every month without issues. 
+          We’ve grown together as businesses. Highly recommend for salons.
+        </p>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card">
+        <div class="review-top">
+          <strong>Fatima R. – Johannesburg</strong>
+          <span class="verified">Verified Buyer</span>
+          <span class="review-date">1 June 2026</span>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>
+          Bought the tea tree cleanser for my teenage son’s acne. After 3 weeks his skin is so much clearer. 
+          I was scared to order from Cape Town to JHB, but it arrived in 3 days, bubble wrapped and safe. 
+          The shop replied to my WhatsApp at 8pm to help. That’s proper service.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+    <div id="specs-content" class="shop-tab-content-shop">
+      <h3 class="shop-table-title-shop">Product Prices</h3>
+      <table class="shop-specs-table-shop">
+        <tr>
+          <th>Product Name</th>
+          <th>Size</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Great Face Oil</td>
+          <td>50ml</td>
+          <td>$88.00</td>
+        </tr>
+        <tr>
+          <td>Body Power</td>
+          <td>200ml</td>
+          <td>$50.00</td>
+        </tr>
+        <tr>
+          <td>Face Cream</td>
+          <td>$40ml</td>
+          <td>$78.00</td>
+        </tr>
+        <tr>
+          <td>Hair Oil</td>
+          <td>100ml</td>
+          <td>$58.00</td>
+        </tr>
+        <tr>
+          <td>Hair Gel</td>
+          <td>150ml</td>
+          <td>$78.00</td>
+        </tr>
+      </table>
+
+      <h3 class="shop-table-title-shop">Bundle Discount</h3>
+      <table class="shop-specs-table-shop shop-offer-table-shop">
+        <tr>
+          <th>Deal</th>
+          <th>Details</th>
+        </tr>
+        <tr>
+          <td>Buy 3 Products</td>
+          <td>Get special discount prices below</td>
+        </tr>
+        <tr>
+          <td>$70 Products</td>
+          <td>Now $60.00 each</td>
+        </tr>
+        <tr>
+          <td>$78 Products</td>
+          <td>Now $60.00 each</td>
+        </tr>
+        <tr>
+          <td>$88 Products</td>
+          <td>Now $70.00 each</td>
+        </tr>
+      </table>
+    </div>
+
+    <div id="reviews-tab" class="shop-tab-content-shop">
+      <p>★★★★★ "Best face oil I've ever used. My skin feels amazing!" - Sarah K.</p>
+      <p>★★★★★ "Absolutely love this. Smells divine and works wonders." - Mike T.</p>
+    </div>
+  </div>
+
+
+
+
+   <div class="shop-related-shop">
+    <h2 class="shop-related-title-shop">Related Products</h2>
+      <a href="https://wa.me/27721234567?text=Hi! I want to order Body Power" 
+         target="_blank" 
+          style="text-decoration: none; color: inherit;">
+      <div class="shop-related-card-shop">
+        <img src="./assets/images/product5.png" alt="Face oil" class="shop-related-image-shop">
+        <div class="shop-related-name-shop">Face Cream</div>
+        <div class="shop-related-price-shop">$50.00</div>
+      </div>
+      </a>
+
+
+
+      <a href="https://wa.me/27721234567?text=Hi! I want to order Face Cream" 
+         target="_blank" 
+          style="text-decoration: none; color: inherit;">
+      <div class="shop-related-card-shop">
+        <img src="./assets/images/product8.png" alt="Face Cream" class="shop-related-image-shop">
+        <div class="shop-related-name-shop">Face Cream</div>
+        <div class="shop-related-price-shop">$78.00</div>
+      </div>
+      </a>
+
+
+      <a href="https://wa.me/27721234567?text=Hi! I want to order hair oil" 
+         target="_blank" 
+          style="text-decoration: none; color: inherit;">
+      <div class="shop-related-card-shop">
+        <img src="./assets/images/image 19-6.png" alt="Hair Oil" class="shop-related-image-shop">
+        <div class="shop-related-name-shop">Hair Oil</div>
+        <div class="shop-related-price-shop">$50.00</div>
+      </div>
+      </a>
+
+
+<a href="https://wa.me/27721234567?text=Hi! I want to order hair jel" 
+         target="_blank" 
+          style="text-decoration: none; color: inherit;">
+      <div class="shop-related-card-shop">
+        <img src="./assets/images/Frame 248.png" alt="Hair Oil" class="shop-related-image-shop">
+        <div class="shop-related-name-shop">Hair Jel</div>
+        <div class="shop-related-price-shop">$92.00</div>
+      </div>
+      </a>
+  </div>
+
+
+  
+  
+
+
+<div class="shop-lightbox-shop" id="shopLightbox" onclick="closeShopLightbox()">
+  <button class="shop-lightbox-close-shop" onclick="closeShopLightbox()">&times;</button>
+  <img src="./assets/images/product3.png" alt="Lightbox" class="shop-lightbox-img-shop" id="shopLightboxImg">
+</div>
+
+
+  
+<div class="banner-container">
+  <img src="./assets/images/product3.png" class="banner-img" alt="pmm banner">
+</div>
+
+<section class="info-strip">
+  <div class="products-line">
+    <div class="product-info">
+      <span class="product-name">GREAT FACE CREAM</span>
+      <div class="starz">★★★★★</div>
+    </div>
+    <div class="pricez">$108.00</div>
+  </div>
+  
+  <div class="load-more">LOAD MORE</div>
+  <div class="page-numbers">1 2 3 4 5 6</div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="contacts-section">
+
+<form id="contactsForm" class="contacts-form">
+
+<div class="left-side">
+
+<input type="email"
+placeholder="Email"
+required>
+
+<input type="tel"
+placeholder="Phone Number"
+required>
+
+</div>
+
+<div class="right-side">
+  <h2>CONTACTS</h2>
+  <p>+27 84 343 0299</p>
+  <a href="https://wa.me/27843430299" target="_blank" class="whatsapp-link">
+    <i class="fab fa-whatsapp"></i> WhatsApp Us
+  </a>
+  
+  <button type="submit" class="send-btn">SEND</button>
+</div>
+
+
+</form>
+
+</section>
+
+
+
+
+
+<footer class="footer">
+  
+  <div class="footer-logo">skeen</div>
+  
+  <div class="footer-column">
+    <p class="footer-heading">FOLLOW US</p>
+    <a href="https://www.instagram.com/yourusername" target="_blank">INSTAGRAM</a>
+    <a href="https://www.youtube.com/@yourchannel" target="_blank">YOUTUBE</a>
+    <a href="https://www.facebook.com/yourpage" target="_blank">FACEBOOK</a>
+  </div>
+
+  <div class="footer-column">
+    <a href="index.html">HOME</a>
+    <a href="shop.html">SHOP</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="blog.html">BLOG</a>
+  </div>
+
+  </footer>
+   
+   <script>
+    // TAB FUNCTION - for Description/Specs/Reviews
+    function openTab(evt, tabName) {
+      var tabPanels = document.querySelectorAll(".tab-panel");
+      tabPanels.forEach(function(panel) {
+        panel.style.display = "none";
+      });
+      
+      var tabBtns = document.querySelectorAll(".tab-btn");
+      tabBtns.forEach(function(btn) {
+        btn.classList.remove("active");
+      });
+      
+      document.getElementById(tabName).style.display = "block";
+      evt.currentTarget.classList.add("active");
+    }
+
+    // Show first tab on page load
+    if (document.getElementById("description")) {
+      document.getElementById("description").style.display = "block";
+    }
+
+    // PUT YOUR OTHER JS CODE BELOW HERE
+    // If you had menu code, slider code, etc, paste it here
+    
+  </script>
+
+
+      <script src="js/shop.js"></script>
+    <script src="scripts/script.js"></script>
+    <script src="script.js"></script>
+  
+
+
+</body>
+</html>
